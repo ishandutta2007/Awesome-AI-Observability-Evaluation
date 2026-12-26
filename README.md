@@ -99,6 +99,7 @@ The open-source ecosystem provides transparent, vendor-neutral, and self-hosted 
 - **[WhyLogs](https://github.com/whylabs/whylogs)** — Statistical profiling and drift detection engine for streaming pipelines.
 - **[OpenLLMetry](https://github.com/traceloop/openllmetry)** — Portable, vendor-agnostic OTel tracing spans.
 - **[n8n AI Observability Templates](https://n8n.io)** — Automated workflow orchestration for production quality anomaly alerts and Slack notifications.
+- **[NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway)** — Apache-2.0 CLI and format specification for locally verifying supported signed AI measurement evidence archives.
 
 ---
 
